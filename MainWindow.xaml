@@ -13,6 +13,6 @@
             <RowDefinition Height="183*"/>
         </Grid.RowDefinitions>
         <Image Source="/closeup-shot-beautiful-butterfly-with-interesting-textures-orange-petaled-flower.jpg" Name="img" Stretch="UniformToFill" Grid.RowSpan="3"/>
-        <Button Content="text" HorizontalAlignment="Left" Margin="30,21,0,0" VerticalAlignment="Top" RenderTransformOrigin="-0.41,-0.211" Name="btn1" Height="33" Width="87" Click="btn1_Click" Background="#FF47D725" Foreground="#FFF01111" Grid.Row="2"/>
+        <Button Content="text" HorizontalAlignment="Left" Margin="30,21,0,0" VerticalAlignment="Top" RenderTransformOrigin="-0.41,-0.211" Name="btn1" Height="33" Width="87" Click="btn1_Click" Background="#FF47D725" Foreground="#FF1157F0" Grid.Row="2"/>
     </Grid>
 </Window>
